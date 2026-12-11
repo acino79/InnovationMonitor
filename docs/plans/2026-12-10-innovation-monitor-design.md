@@ -43,7 +43,7 @@ src/               the Python code
 
 - Adding a Topic means adding a folder under `topics/`, with no code changes.
 - The daily job writes only to `data/`. The generated site is deployed, never committed.
-- Claude is called through Claude Code in headless mode, with no tools, using the owner's subscription token (`claude setup-token`, valid one year). The model is Haiku, set per Topic. This call sits behind one interface so an API key can replace it.
+- Claude is called through Claude Code in headless mode, with no tools, using the owner's subscription token (`claude setup-token`, valid one year). The model is Haiku 5.5, set per Topic. This call sits behind one interface so an API key can replace it.
 
 ## 4. Components & Data Flow
 
