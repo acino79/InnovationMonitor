@@ -26,6 +26,10 @@ The glossary is [../../CONTEXT.md](../../CONTEXT.md). Decisions are kept here so
 - **Resolution**: The "no tools" check allows that one tool only.
 - **Prevention**: Do not set `--max-turns 1`.
 
+- **Issue**: The repo uses SHA-256 object IDs (a GitHub public preview), and `actions/checkout@v4` fails with "couldn't find remote ref".
+- **Resolution**: Use `actions/checkout@v7` (SHA-256 support since v6.0.3).
+- **Prevention**: Use current action versions, or create the repo with SHA-1.
+
 ## 4. Current State Handoff
 - **Summary**: The smoke test passes locally. It has not yet run in GitHub Actions.
 - **Critical Path**: Owner creates the repo and token secret, then runs `smoke.yml`.
